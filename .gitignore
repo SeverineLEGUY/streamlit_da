@@ -1,1 +1,19 @@
-.python-version
+﻿.python-version
+
+# Environnements Python
+.venv/
+venv/
+env/
+
+# Fichiers temporaires
+__pycache__/
+*.py[cod]
+
+# Fichiers sensibles
+.env
+.streamlit/secrets.toml
+
+# Outils locaux
+.idea/
+.vscode/
+.DS_Store
