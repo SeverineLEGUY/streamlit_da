@@ -1,4 +1,4 @@
-﻿.python-version
+.python-version
 
 # Environnements Python
 .venv/
@@ -17,3 +17,6 @@ __pycache__/
 .idea/
 .vscode/
 .DS_Store
+
+# Données Kaggle brutes
+data/raw/
